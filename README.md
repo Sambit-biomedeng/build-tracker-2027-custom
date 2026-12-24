@@ -39,7 +39,7 @@ It also works as a **phone app**: below 1080px the sidebar becomes a sticky top 
 ## Open it
 
 - **Double-click `index.html`**, or
-- **Live (GitHub Pages):** <https://sambit-biomedeng.github.io/build-tracker-2027-custom/> once Pages is enabled, or
+- **Live (GitHub Pages):** <https://sambit-biomedeng.github.io/build-tracker-2027-custom/>, or
 - Serve the folder locally: `python3 -m http.server 8000` and visit `http://localhost:8000`.
 
 Everything is bundled: the fonts (Instrument Serif, Manrope, JetBrains Mono — latin subset, SIL Open Font License) are embedded in `assets/fonts/fonts.css`, so it looks right offline with no Google Fonts request.
