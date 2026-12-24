@@ -1,0 +1,14 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Local ephemeris files (download separately to regenerate astro-data.js)
+ephe/
+
+# Local backups exported from the tracker
+build-year-2027-backup-*.json

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Year — The 2027 Build Tracker</title>
+  <meta name="description" content="A customisable, birthday-anchored 2027 tracker: set your birth date, build wealth, health and your next career move, write your own rules, and plan with the sky of 2027 (Swiss Ephemeris, IST).">
+  <meta name="theme-color" content="#f4f0e3">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316251e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-style='italic' fill='%23c9ea5b'%3EBY%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <div class="app">
+    <aside class="sidebar" aria-label="Sidebar">
+      <a class="brand" href="#/command" aria-label="Build Year — The 2027 Build Tracker, home">
+        <span class="brand-mark">Build<span>/</span>Year</span>
+        <span class="brand-sub">THE 2027 BUILD TRACKER</span>
+      </a>
+
+      <div class="side-section-label">YOUR OPERATING SYSTEM</div>
+      <nav class="side-nav" id="sideNav" aria-label="Primary"></nav>
+
+      <div class="side-bottom">
+        <div class="side-today" id="sideToday"></div>
+        <div class="side-bday" id="sideBday"></div>
+        <div class="side-save" id="saveStatus" aria-live="polite"></div>
+        <p class="side-fine">Times are IST · data stays in this browser. Astro is a planning lens, not a forecast.</p>
+      </div>
+    </aside>
+
+    <div class="mobile-bar">
+      <div class="mobile-top">
+        <a class="brand brand-sm" href="#/command" aria-label="Build Year home"><span class="brand-mark">Build<span>/</span>Year</span><span class="brand-sub">THE 2027 BUILD TRACKER</span></a>
+        <span class="mobile-today" id="mobileToday"></span>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Primary mobile"></nav>
+    </div>
+
+    <main id="view" class="main" tabindex="-1">
+      <noscript>
+        <div class="noscript">This tracker needs JavaScript to run. Open <code>index.html</code> in any modern browser with JavaScript enabled — no server or install needed.</div>
+      </noscript>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+
+  <script src="astro-data.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/views-dashboard.js"></script>
+  <script src="js/views-calendar.js"></script>
+  <script src="js/views-cosmos.js"></script>
+  <script src="js/views-review.js"></script>
+  <script src="js/views-customise.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
